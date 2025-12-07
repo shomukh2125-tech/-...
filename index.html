@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- صفحة البداية -->
+<div id="startPage">
+  <h2>عيناتكم بإيديٍ أمينة، من السحب إلى الاستقبال نأتيكم بسرعة البرق</h2>
+  <img id="runnerGif" src="https://media.giphy.com/media/sRKg9r2YWeCTG5JTTo/giphy.gif" alt="رجل يجري ويحمل صندوق">
+  <button onclick="showTable()">استعراض الجدول وأرقام التواصل</button>
+</div>
+
+<!-- صفحة الجدول -->
+<div id="tablePage" style="display:none;">
+  <h2>جدول النقل</h2>
+  <table>
+    <tr>
+      <th>الوقت</th>
+      <th>الشخص</th>
+      <th>رقم التواصل</th>
+      <th>إرسال رسالة</th>
+    </tr>
+    <tr><td>8:30</td><td>شموخ</td><td>0566097250</td><td><button onclick="openWhatsapp('0566097250')">واتساب</button></td></tr>
+    <tr><td>9:30</td><td>شموخ</td><td>0566097250</td><td><button onclick="openWhatsapp('0566097250')">واتساب</button></td></tr>
+    <tr><td>10:30</td><td>شموخ</td><td>0566097250</td><td><button onclick="openWhatsapp('0566097250')">واتساب</button></td></tr>
+    <tr><td>11:30</td><td>شموخ</td><td>0566097250</td><td><button onclick="openWhatsapp('0566097250')">واتساب</button></td></tr>
+    <tr><td>12:00</td><td>شموخ</td><td>0566097250</td><td><button onclick="openWhatsapp('0566097250')">واتساب</button></td></tr>
+    <tr><td>1:00</td><td>شموخ</td><td>0566097250</td><td><button onclick="openWhatsapp('0566097250')">واتساب</button></td></tr>
+    <tr><td>1:30</td><td>وسن</td><td>+966550344822</td><td><button onclick="openWhatsapp('+966550344822')">واتساب</button></td></tr>
+    <tr><td>2:00</td><td>وسن</td><td>+966550344822</td><td><button onclick="openWhatsapp('+966550344822')">واتساب</button></td></tr>
+    <tr><td>2:30</td><td>وسن</td><td>+966550344822</td><td><button onclick="openWhatsapp('+966550344822')">واتساب</button></td></tr>
+    <tr><td>3:00</td><td>وسن</td><td>+966550344822</td><td><button onclick="openWhatsapp('+966550344822')">واتساب</button></td></tr>
+    <tr><td>3:30</td><td>وسن</td><td>+966550344822</td><td><button onclick="openWhatsapp('+966550344822')">واتساب</button></td></tr>
+  </table>
+  <br>
+  <button onclick="showFeedback()">للشكاوى والاقتراحات</button>
+  <br><br>
+  <p>الاستاذة القديرة / شموخ : 0566097250</p>
+  <p>الاستاذة القديرة / وسن : +966550344822</p>
+</div>
+
+<!-- صفحة التقييم -->
+<div id="feedbackPage" style="display:none; position: relative; height: 400px;">
+  <h2>هل نحن أفضل ثنائي قدم عمل متكامل؟</h2>
+  <button onclick="goodClick()">نعم</button>
+  <!-- أزرار "لا" متعددة -->
+  <button class="no-btn" id="noBtn1">لا</button>
+  <button class="no-btn" id="noBtn2">لا</button>
+  <button class="no-btn" id="noBtn3">لا</button>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
